@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17251e">
+  <meta name="description" content="크리스마스와 연애 600일을 기념하는 둘만의 방탈출 게임">
+  <title>THE 600 DAYS MISSION</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" id="home-link" aria-label="처음 화면으로">
+        <span class="wordmark-star" aria-hidden="true">✦</span>
+        <span>THE <b>600</b> DAYS MISSION</span>
+      </a>
+      <div class="topbar-right">
+        <span class="christmas-label"><span aria-hidden="true">✶</span> CHRISTMAS EDITION</span>
+        <span class="timer" id="timer" hidden aria-label="플레이 시간">00:00</span>
+      </div>
+    </header>
+
+    <main id="app" class="main-content" aria-live="polite"></main>
+    <footer class="footer"><span>MADE WITH LOVE</span><span class="footer-heart" aria-hidden="true">♥</span><span>600 DAYS &amp; COUNTING</span></footer>
+  </div>
+</body>
+</html>
