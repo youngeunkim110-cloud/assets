@@ -9,15 +9,15 @@ window.GAME_DATA = {
   subtitle: "둘만의 기억을 풀어 잠긴 크리스마스 선물을 찾아주세요.",
   /* 실제 사진을 넣은 뒤 추억 사진의 정답과 사진 순서도 함께 수정하세요. */
   photos: {
-    travel: "images/travel.jpg",
+    travel: "assets/images/travel.jpg",
     timeMachine: [
-      { id: "A", src: "images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
-      { id: "B", src: "images/memory-b.jpg", label: "하늘공원" },
-      { id: "C", src: "images/memory-c.jpg", label: "제주도", orientation: "portrait" },
-      { id: "D", src: "images/memory-d.jpg", label: "용산" }
+      { id: "A", src: "assets/images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
+      { id: "B", src: "assets/images/memory-b.jpg", label: "하늘공원" },
+      { id: "C", src: "assets/images/memory-c.jpg", label: "제주도", orientation: "portrait" },
+      { id: "D", src: "assets/images/memory-d.jpg", label: "용산" }
     ],
-    secret: "images/secret.jpg",
-    couple: "images/couple.jpg"
+    secret: "assets/images/secret.jpg",
+    couple: "assets/images/couple.jpg"
   },
   /* 퍼즐을 모두 끝내면 모은 숫자를 아래 비밀번호와 대조합니다. */
   passcode: "600261224",
