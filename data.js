@@ -9,15 +9,15 @@ window.GAME_DATA = {
   subtitle: "둘만의 기억을 풀어 잠긴 크리스마스 선물을 찾아주세요.",
   /* 실제 사진을 넣은 뒤 추억 사진의 정답과 사진 순서도 함께 수정하세요. */
   photos: {
-    travel: "assets/images/travel.jpg",
+    travel: "images/travel.jpg",
     timeMachine: [
-      { id: "A", src: "assets/images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
-      { id: "B", src: "assets/images/memory-b.jpg", label: "하늘공원" },
-      { id: "C", src: "assets/images/memory-c.jpg", label: "제주도", orientation: "portrait" },
-      { id: "D", src: "assets/images/memory-d.jpg", label: "용산" }
+      { id: "A", src: "images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
+      { id: "B", src: "images/memory-b.jpg", label: "하늘공원" },
+      { id: "C", src: "images/memory-c.jpg", label: "제주도", orientation: "portrait" },
+      { id: "D", src: "images/memory-d.jpg", label: "용산" }
     ],
-    secret: "assets/images/secret.jpg",
-    couple: "assets/images/couple.jpg"
+    secret: "images/secret.jpg",
+    couple: "images/couple.jpg"
   },
   /* 퍼즐을 모두 끝내면 모은 숫자를 아래 비밀번호와 대조합니다. */
   passcode: "600261224",
@@ -125,11 +125,11 @@ window.GAME_DATA = {
   ],
   /* 보너스 당첨권과 별도로 아래 여섯 선물 중 하나를 뽑습니다. */
   gifts: [
-    "오빠에게 찰떡인 마성의 향수",
+    "오빠에게 찰떡인 영은이 pick 마성의 향수",
     "오빠의 따뜻한 겨울이 되어줄 포근한 스웨터",
-    "오빠의 건강을 책임질 운동용품",
+    "오빠의 모닝 활력소 수영용품",
     "여신과 함께 식사를 해요. 레스토랑 데이트권",
-    "알콩달콤 커플 아이템 구매권",
-    "10만 원 상당의 자유 백화점 쇼핑권"
+    "영은이와 알콩달콤 커플 아이템 구매권",
+    "영은이와 함께하는 백화점 쇼핑권"
   ]
 };
