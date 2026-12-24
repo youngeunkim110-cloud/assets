@@ -11,13 +11,13 @@ window.GAME_DATA = {
   photos: {
     travel: "assets/images/travel.jpg",
     timeMachine: [
-      { id: "A", src: "assets/images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
-      { id: "B", src: "assets/images/memory-b.jpg", label: "하늘공원" },
-      { id: "C", src: "assets/images/memory-c.jpg", label: "제주도", orientation: "portrait" },
-      { id: "D", src: "assets/images/memory-d.jpg", label: "용산" }
+      { id: "A", src: "images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
+      { id: "B", src: "images/memory-b.jpg", label: "하늘공원" },
+      { id: "C", src: "images/memory-c.jpg", label: "제주도", orientation: "portrait" },
+      { id: "D", src: "images/memory-d.jpg", label: "용산" }
     ],
-    secret: "assets/images/secret.jpg",
-    couple: "assets/images/couple.jpg"
+    secret: "images/secret.jpg",
+    couple: "images/couple.jpg"
   },
   /* 퍼즐을 모두 끝내면 모은 숫자를 아래 비밀번호와 대조합니다. */
   passcode: "600261224",
