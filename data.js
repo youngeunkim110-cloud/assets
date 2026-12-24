@@ -9,7 +9,7 @@ window.GAME_DATA = {
   subtitle: "둘만의 기억을 풀어 잠긴 크리스마스 선물을 찾아주세요.",
   /* 실제 사진을 넣은 뒤 추억 사진의 정답과 사진 순서도 함께 수정하세요. */
   photos: {
-    travel: "assets/images/travel.jpg",
+    travel: "images/travel.jpg",
     timeMachine: [
       { id: "A", src: "images/memory-a.jpg", label: "한강공원", orientation: "portrait" },
       { id: "B", src: "images/memory-b.jpg", label: "하늘공원" },
